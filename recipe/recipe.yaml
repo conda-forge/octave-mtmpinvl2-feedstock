@@ -1,6 +1,6 @@
 context:
   name: mtmpinvl2
-  version: "1.1.2"
+  version: "1.1.4"
 
 package:
   name: octave-${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/econcz/${{ name }}/releases/download/v${{ version }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 74774129ea05a3045cd99f76255cb2fabfb23d4a3021cfda6d4af3ceed68ba10
+  sha256: a80c772785e957c53871d2e84044a6e2a6753c12e1b2d57bacb512b77b607429
   target_directory: ${{ name }}
 
 build:
